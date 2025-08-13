@@ -1,0 +1,53 @@
+[
+  {
+    "id": "uk-victoria-cross-1916-smith",
+    "country": "UK",
+    "medal": "Victoria Cross",
+    "conflict": "WWI",
+    "recipient": "Pte. Thomas J. Smith",
+    "serviceNumber": "12345",
+    "unit": "1st Battalion, Royal Fusiliers",
+    "dateAwarded": "1916-07-14",
+    "citation": "For most conspicuous bravery at the Somme... (demo text)",
+    "sources": [
+      {
+        "name": "London Gazette",
+        "url": "https://www.thegazette.co.uk"
+      }
+    ]
+  },
+  {
+    "id": "us-bronze-star-1944-johnson",
+    "country": "USA",
+    "medal": "Bronze Star Medal",
+    "conflict": "WWII",
+    "recipient": "Sgt. Harold Johnson",
+    "serviceNumber": "O-678901",
+    "unit": "36th Infantry Division",
+    "dateAwarded": "1944-12-08",
+    "citation": "Displayed heroic conduct in the Vosges mountains... (demo text)",
+    "sources": [
+      {
+        "name": "NARA",
+        "url": "https://www.archives.gov"
+      }
+    ]
+  },
+  {
+    "id": "au-vietnam-medal-1970-nguyen",
+    "country": "Australia",
+    "medal": "Vietnam Medal",
+    "conflict": "Vietnam War",
+    "recipient": "Spr. Minh Nguyen",
+    "serviceNumber": "471234",
+    "unit": "1st Field Squadron, RAE",
+    "dateAwarded": "1970-03-21",
+    "citation": "For distinguished service during operations in Phuoc Tuy... (demo text)",
+    "sources": [
+      {
+        "name": "AWM Roll",
+        "url": "https://www.awm.gov.au"
+      }
+    ]
+  }
+]
